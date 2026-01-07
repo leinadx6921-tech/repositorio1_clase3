@@ -11,5 +11,6 @@ package programas;
 public class Ahorro {
     public static void main (String[] args){
         System.out.println("Ahorro Mensual");
+        System.out.println("Ahorro semestrual");
     }
 }
